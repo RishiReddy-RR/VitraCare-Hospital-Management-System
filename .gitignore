@@ -1,0 +1,49 @@
+target/
+**/target/
+
+# IDE and workspace-local settings
+.idea/
+.vscode/
+*.iml
+
+# Generated artifacts and archives
+dependency-reduced-pom.xml
+*.class
+*.jar
+*.zip
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs, editor state, and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+*.local.properties
+credentials.*
+secrets.*
+
+# Local database exports and backups
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.mdb
+*.sql.bak
+*.sql.backup
+*.sql.gz
+*.sql.xz
+*.sql.zip
+*.mysql
+*.dump
+*.backup
