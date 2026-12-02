@@ -144,4 +144,9 @@ Database credentials are not stored in the repository. The launcher asks for a p
 
 ## Contributors
 
-No verified team member names or IDs are maintained in the project files. Add contributor information only when the team confirms the names and identifiers to publish.
+Rishikesh Reddy Kotha-2025A7PS009U
+Siddharth Yadav-2025A7PS0173U
+Dan John Thomas-2025A7PS0667U
+Rakshit Ragavendhar-2025A7PS0123U
+Arjun sabi kumar-2025A7PS0216U
+Tanzil Ahmed-2024A7PS0179U
